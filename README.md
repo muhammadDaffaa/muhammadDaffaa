@@ -1,26 +1,79 @@
-# 💫 About Me:
-<!-- -👋 Hi, I’m @muhammadDaffaa<br>- 👀 I’m interested in All of Projects about Python for Data Engineer<br>- 🌱 I’m currently learning Python & Tools of Data Engineer<br>- 👯 I’m looking to collaborate on Data Project<br>- 📫 How to reach me just visit and direct message to My LinkedIn !<br>-⚡ I keep try my best learning for every new technologies<br>- 🔭 I want to work as Data Engineer-->
+<div align="center">
 
--👋 Hi, I’m @muhammadDaffaa<br>- 👀 I’m currently working as Azure Presales Support<br>- 🌱 I’m currently learning Cloud & Hybrid Techonology<br>- 📫 How to reach me just visit and direct message to My LinkedIn !<br>-⚡ I keep try my best learning for every new technologies<br>- 🔭 I want to work as Cloud Engineer
+# 👋 Hi, I'm Muhammad Daffa Ath Tharriq
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/AESSA#7636) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/muhammad-daffa/) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/16737452) 
+### ☁️ Azure Cloud Solution Architect · Presales
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/Python-%23ED8B00.svg?style=flat&logo=python&logoColor=white) ![LINUX](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=flat&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=flat&logo=apache&logoColor=white) 	![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white)
-<!-- 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=muhammadDaffaa&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=muhammadDaffaa&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadDaffaa&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact) -->
+📍 Jakarta, Indonesia · 🌏 Open to Singapore/Malaysia, Australia & the Middle East
 
-<!-- ### ✍️ Random Dev Quote -->
-<!-- ![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=dark) -->
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![AZ-104](https://img.shields.io/badge/AZ--104-Administrator-0078D4?style=for-the-badge)
+![AZ-305](https://img.shields.io/badge/AZ--305-Solutions_Architect-0078D4?style=for-the-badge)
+![AZ-700](https://img.shields.io/badge/AZ--700-In_Progress-FFB900?style=for-the-badge)
 
-<!-- ### 😂 Random Dev Meme -->
-<!-- <img src="https://rm.up.railway.app/" width="512px"/> -->
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=muhammadDaffaa&icon=1&color=3)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🧭 What I do
+
+I design **hybrid cloud solutions** and help customers adopt Azure with
+confidence — from landing zone and networking design to governance,
+cost control, and AI adoption. My direction: **Hybrid Cloud Consultant /
+Technical Account Manager** — business outcomes first, hands-on where it counts.
+
+| 🎯 Focus | 🔧 In practice |
+|---|---|
+| 🌐 Hybrid networking | Hub-spoke, VPN/ExpressRoute, private DNS, Azure Firewall |
+| 🛡️ Security & governance | Entra ID, Policy, landing zone guardrails |
+| 🚀 Migration & resilience | Azure Migrate, backup/DR, CAF adoption path |
+| 💸 FinOps | Cost visibility, reservations, right-sizing |
+| 🤖 AI & data adoption | Azure AI services, grounding, responsible AI |
+
+## 🏅 Certifications
+
+- ✅ **AZ-900** — Azure Fundamentals
+- ✅ **AZ-104** — Azure Administrator Associate
+- ✅ **AZ-305** — Azure Solutions Architect Expert
+- 🎯 **AZ-700** — Azure Network Engineer Associate *(in progress)*
+
+## 🛠️ Featured projects
+
+### 💰 [Pocket Ledger](https://github.com/muhammadDaffaa/pocket-ledger)
+
+Personal finance ledger with a **Telegram bot + Mini App** — budget planning
+up to 3 periods ahead, queue + impact preview, month-to-month charts,
+idempotent writes. FastAPI · SQLite · Docker · Tailscale Funnel, running in
+production on a Raspberry Pi.
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Python](https://img.shields.io/badge/Python_3.13-3776AB?style=flat-square&logo=python&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram_Mini_App-26A5E4?style=flat-square&logo=telegram&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+
+### 🧪 Azure networking labs
+
+Hands-on AZ-700 labs with topology, scope, findings, defense checks, and
+cleanup evidence. *(link after publish)*
+
+## 🧰 Toolbox
+
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Bicep](https://img.shields.io/badge/Bicep-1E90FF?style=flat-square)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+## 📫 Reach me
+
+- 🐙 GitHub: [@muhammadDaffaa](https://github.com/muhammadDaffaa)
+- 📍 DKI Jakarta, Indonesia
+- 💼 Open to Hybrid Cloud Consultant / TAM roles abroad
+
+<div align="center">
+
+*Design it right, govern it well, prove it with evidence.* ☁️
+
+</div>
