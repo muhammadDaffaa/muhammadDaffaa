@@ -69,6 +69,8 @@ cleanup evidence. *(link after publish)*
 ## 📫 Reach me
 
 - 🐙 GitHub: [@muhammadDaffaa](https://github.com/muhammadDaffaa)
+- 💼 LinkedIn: [Muhammad Daffa Ath Tharriq](https://www.linkedin.com/in/muhammad-daffa/)
+- ✉️ Email: [muhammaddaffa0606@gmail.com](mailto:muhammaddaffa0606@gmail.com)
 - 📍 DKI Jakarta, Indonesia
 - 💼 Open to Hybrid Cloud Consultant / TAM roles abroad
 
